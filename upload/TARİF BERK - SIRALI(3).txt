@@ -1,0 +1,388 @@
+=====================================
+  BERK'İN DONURMA SIRALAMASI
+   Zevkine Göre 0-100 Puanlama
+=====================================
+
+Profil: Karamel favori, kahve seviyor, sütlü çikolata,
+tuzlu-tatlı dengesi, macera ruhu var.
+
+-------------------------------------
+ 1. KARAMELLİ (DONDURMA) — 97/100
+-------------------------------------
+Favori tatın! Karamel her zaman bir numara.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Karamelli" satırı
+
+-------------------------------------
+ 2. KARAMELLİ TUZLU (GELATO) — 95/100
+-------------------------------------
+Karamel + tuz = tuzlu-tatlı dengesi tam sana göre.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Karamelli Tuzlu" satırı
+
+-------------------------------------
+ 3. KARAMELLİ FRAPPE — 93/100
+-------------------------------------
+Espresso + karamel sos + süt + buz + tuz. Yaz için ideal.
+Program: Frappe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "6. Frappe" bölümü, "Karamelli Frappe" satırı
+
+-------------------------------------
+ 4. KARAMELLİ MİLKSHAKE — 92/100
+-------------------------------------
+Karamelli dondurma + karamel sos + süt. İçecek formunda karamel şöleni.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Karamelli" satırı
+
+-------------------------------------
+ 5. KAHVELİ (DONDURMA) — 91/100
+-------------------------------------
+Phillips espresso ile denenmiş, yenen en iyi dondurmalardan.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Kahveli" satırı
+
+-------------------------------------
+ 6. KAHVELİ GELATO — 90/100
+-------------------------------------
+İtalyan usulü yoğun kahve lezzeti. 2 shot espresso ile.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Kahveli Gelato" satırı
+
+-------------------------------------
+ 7. ZENCEFİLLİ KARAMELLİ — 89/100
+-------------------------------------
+Karamel + hafif zencefil acılığı. Fancy ama tanıdık.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Zencefilli Karamelli" satırı
+
+-------------------------------------
+ 8. MOCHA FRAPPE — 88/100
+-------------------------------------
+Espresso + çikolata sos + süt. Kahve + çikolata klasik uyumu.
+Program: Frappe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "6. Frappe" bölümü, "Mocha Frappe" satırı
+
+-------------------------------------
+ 9. KURABİYELİ FRAPPE — 87/100
+-------------------------------------
+Espresso + süt + Oreo kurabiye. Kahve + kurabiye combo.
+Program: Frappe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "6. Frappe" bölümü, "Kurabiyeli Frappe" satırı
+
+-------------------------------------
+10. ÇİKOLATALI BROWNIE (DONDURMA) — 86/100
+-------------------------------------
+Yoğun çikolata + brownie parçacıkları. Sütlü çikolata seviyorsan bayılırsın.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Çikolatalı Brownie" satırı
+
+-------------------------------------
+11. TIRAMİSU (DONDURMA) — 85/100
+-------------------------------------
+Kahve + mascarpone + kakao. İtalyan klasik.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Tiramisu" satırı
+
+-------------------------------------
+12. ÇİKOLATALI GELATO — 84/100
+-------------------------------------
+150g bitter çikolata ile yoğun İtalyan çikolatası.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Çikolatalı Gelato" satırı
+
+-------------------------------------
+13. ÇİKOLATALI FRAPPE — 83/100
+-------------------------------------
+Espresso + kakao + süt + buz. Soğuk çikolata keyfi.
+Program: Frappe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "6. Frappe" bölümü, "Çikolatalı Frappe" satırı
+
+-------------------------------------
+14. OREO MİLKSHAKE — 82/100
+-------------------------------------
+Vanilyalı dondurma + Oreo + süt. Oreolu seviyorsan bu da harika.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Oreo" satırı
+
+-------------------------------------
+15. KLASİK KAHVE FRAPPE — 81/100
+-------------------------------------
+Phillips espresso + süt + buz. Sade ve temiz kahve tadı.
+Program: Frappe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "6. Frappe" bölümü, "Klasik Kahve Frappe" satırı
+
+-------------------------------------
+16. FIRIK EZMELİ (DONDURMA) — 80/100
+-------------------------------------
+Tuzlu-tatlı combo. Üstüne çikolata sos + tuz serp.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Fıstık Ezmeli" satırı
+
+-------------------------------------
+17. KREMALI VANİLYA — 78/100
+-------------------------------------
+Kremsi, yumuşak, her zaman iyi gider.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Kremalı Vanilya" satırı
+
+-------------------------------------
+18. MUZLU FISTIK EZMELİ MİLKSHAKE — 77/100
+-------------------------------------
+Dondurma + muz + fıstık ezmesi + süt. Tok tutucu ve lezzetli.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Muzlu Fıstık Ezmeli" satırı
+
+-------------------------------------
+19. ÇİKOLATALI MİLKSHAKE — 76/100
+-------------------------------------
+2 top dondurma + kakao + süt. Klasik çikolata shake.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Çikolatalı" satırı
+
+-------------------------------------
+20. FIRIKLI (GELATO) — 75/100
+-------------------------------------
+Antep fıstığı ezmesi ile yoğun İtalyan gelato'su.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Fıstıklı" satırı
+
+-------------------------------------
+21. KLASİK İTALYAN VANİLYA (GELATO) — 74/100
+-------------------------------------
+Yumurta sarısı + vanilya çubuğu ile geleneksel İtalyan.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Klasik İtalyan Vanilya" satırı
+
+-------------------------------------
+22. MUZLU (DONDURMA) — 72/100
+-------------------------------------
+Pratik ve doğal tatlılık.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Muzlu" satırı
+
+-------------------------------------
+23. BEYAZ ÇİKOLATALI ÇİLEKLİ — 70/100
+-------------------------------------
+Beyaz çikolata + taze çilek. Hafif ama lezzetli.
+Program: Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "1. Dondurma" bölümü, "Beyaz Çikolatalı Çilekli" satırı
+
+-------------------------------------
+24. BUZLU ÇİKOLATA — 68/100
+-------------------------------------
+Soğuk çikolata içecek. Hafif ve ferahlatıcı.
+Program: Buzlu İçecek
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "7. Buzlu İçecek" bölümü, "Buzlu Çikolata" satırı
+
+-------------------------------------
+25. MUZLU FISTIK EZMELİ SMOOTHİE — 65/100
+-------------------------------------
+Muz + fıstık ezmesi + süt + bal. Sağlıklı alternatif.
+Program: Smoothie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "10. Smoothie" bölümü, "Muzlu Fıstık Ezmeli" satırı
+
+-------------------------------------
+26. YABAN MERSİNLİ SORBE — 63/100
+-------------------------------------
+Ekşi-tatlı, ferahlatıcı. Yaban mersini seviyorsan denemelisin.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Yaban Mersinli Sorbe" satırı
+
+-------------------------------------
+27. MUZLU FIT (DONMUŞ YOĞURT) — 60/100
+-------------------------------------
+Hafif ve sağlıklı. Yoğurt bazlı.
+Program: Donmuş Yoğurt
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "5. Donmuş Yoğurt" bölümü, "Muzlu Fit" satırı
+
+-------------------------------------
+28. TROPİKAL SMOOTHİE — 58/100
+-------------------------------------
+Mango + ananas + muz + Hindistan cevizi sütü.
+Program: Smoothie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "10. Smoothie" bölümü, "Tropikal" satırı
+
+-------------------------------------
+29. ORMAN MEYVELERİ SMOOTHİE — 56/100
+-------------------------------------
+Çilek + böğürtlen + ahududu + yoğurt.
+Program: Smoothie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "10. Smoothie" bölümü, "Orman Meyveleri" satırı
+
+-------------------------------------
+30. KARPUZLU SLUSHIE (VİRAL) — 55/100
+-------------------------------------
+Karpuz + süt + bal. Viral ama meyveli, senin damak tadına uzak.
+Program: Slushie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "8. Slushie" bölümü, "Karpuzlu Slushie" satırı
+
+-------------------------------------
+31. ÇİLEKLİ MİLKSHAKE — 54/100
+-------------------------------------
+Dondurma + çilek + süt. Meyveli ama hafif.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Çilekli" satırı
+
+-------------------------------------
+32. BÖĞÜRTLENLİ VANİLYALI (DONMUŞ YOĞURT) — 53/100
+-------------------------------------
+Tek kapta iki lezzet. İlginç ama meyveli ağırlıklı.
+Program: Donmuş Yoğurt
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "5. Donmuş Yoğurt" bölümü, "Böğürtlenli Vanilyalı" satırı
+
+-------------------------------------
+33. KAVUNLU SORBE (VİRAL) — 50/100
+-------------------------------------
+Pratik ve viral, ama meyveli. Yaz için güzel.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Kavunlu Sorbe" satırı
+
+-------------------------------------
+34. VANİLYALI MİLKSHAKE — 48/100
+-------------------------------------
+Çok basit, sade vanilya. Beklentinin altında kalabilir.
+Program: Milkshake
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "9. Milkshake" bölümü, "Vanilyalı" satırı
+
+-------------------------------------
+35. MUZLU LIGHT — 45/100
+-------------------------------------
+Yoğurt bazlı, hafif. Tatlılık düşüklüğü seni sıkabilir.
+Program: Light Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "2. Light Dondurma" bölümü, "Muzlu Light" satırı
+
+-------------------------------------
+36. ÇİLEKLİ LIGHT — 43/100
+-------------------------------------
+Yoğurt + çilek. Çok hafif, tatlı değil.
+Program: Light Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "2. Light Dondurma" bölümü, "Çilekli Light" satırı
+
+-------------------------------------
+37. KLASİK DONMUŞ YOĞURT — 42/100
+-------------------------------------
+Yoğurt + bal + vanilya. Sağlıklı ama basit.
+Program: Donmuş Yoğurt
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "5. Donmuş Yoğurt" bölümü, "Klasik" satırı
+
+-------------------------------------
+38. KAKAOLU LIGHT — 40/100
+-------------------------------------
+Yağsız süt + kakao. Hafif ama çikolata tadı zayıf.
+Program: Light Dondurma
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "2. Light Dondurma" bölümü, "Kakaolu Light" satırı
+
+-------------------------------------
+39. LİMONLU SORBE — 38/100
+-------------------------------------
+Çok ekşi, sadece yazın ferahlık için.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Limonlu Sorbe" satırı
+
+-------------------------------------
+40. ÇİLEKLİ SORBE — 37/100
+-------------------------------------
+Meyveli sorbe. Senin damak tadına uzak.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Çilekli Sorbe" satırı
+
+-------------------------------------
+41. MANGO SORBE — 35/100
+-------------------------------------
+Tropikal, egzotik. Tatlının tam tersi.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Mango Sorbe" satırı
+
+-------------------------------------
+42. ŞEFTALİ SORBE — 34/100
+-------------------------------------
+Meyveli ve hafif.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Şeftali Sorbe" satırı
+
+-------------------------------------
+43. VİŞNELİ SORBE — 33/100
+-------------------------------------
+Ekşi vişne. Tatlı-severler için değil.
+Program: Sorbe
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "3. Sorbe" bölümü, "Vişneli Sorbe" satırı
+
+-------------------------------------
+44. ÇİLEKLİ DONMUŞ YOĞURT — 32/100
+-------------------------------------
+Yoğurt bazlı, hafif meyveli.
+Program: Donmuş Yoğurt
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "5. Donmuş Yoğurt" bölümü, "Çilekli" satırı
+
+-------------------------------------
+45. MANGO-LİME DONMUŞ YOĞURT — 30/100
+-------------------------------------
+Tropikal + yoğurt. Çok farklı.
+Program: Donmuş Yoğurt
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "5. Donmuş Yoğurt" bölümü, "Mango-Lime" satırı
+
+-------------------------------------
+46. ZEYTİNYAĞLI LİMONLU (GELATO) — 28/100
+-------------------------------------
+Çok fancy, çok farklı. Macera gerektirir.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Zeytinyağlı Limonlu" satırı
+
+-------------------------------------
+47. TAHİNLİ GELATO — 26/100
+-------------------------------------
+Tahin aroması çok baskın. Senin tarzın değil.
+Program: Gelato
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "4. Gelato" bölümü, "Tahinli Gelato" satırı
+
+-------------------------------------
+48. PORTAKALLI SLUSHIE — 25/100
+-------------------------------------
+Meyve suyu bazlı, süt yok.
+Program: Slushie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "8. Slushie" bölümü, "Portakallı Slushie" satırı
+
+-------------------------------------
+49. LİMONATALI SLUSHIE — 23/100
+-------------------------------------
+Limonata + buz. Çok basit.
+Program: Slushie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "8. Slushie" bölümü, "Limonatalı Slushie" satırı
+
+-------------------------------------
+50. KAVUNLU SLUSHIE — 22/100
+-------------------------------------
+Kavun suyu + şeker + buz.
+Program: Slushie
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "8. Slushie" bölümü, "Kavunlu Slushie" satırı
+
+-------------------------------------
+51. BUZLU YEŞİL ÇAY — 20/100
+-------------------------------------
+Yeşil çay + bal. Sağlıklı ama senin için sıkıcı.
+Program: Buzlu İçecek
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "7. Buzlu İçecek" bölümü, "Buzlu Yeşil Çay" satırı
+
+-------------------------------------
+52. BUZLU SÜT (AYRAN TARZI) — 18/100
+-------------------------------------
+Süt + su + tuz. Çok basit, lezzetsiz.
+Program: Buzlu İçecek
+→ Tarife Git: Kumtel_Frosti_Tarif_Rehberi.md → "7. Buzlu İçecek" bölümü, "Buzlu Süt" satırı
+
+=====================================
+  İLK 10'UN ÖZETİ
+=====================================
+
+ 1. Karamelli            — 97  (Dondurma)
+ 2. Karamelli Tuzlu      — 95  (Gelato)
+ 3. Karamelli Frappe     — 93  (Frappe)
+ 4. Karamelli Milkshake  — 92  (Milkshake)
+ 5. Kahveli              — 91  (Dondurma)
+ 6. Kahveli Gelato       — 90  (Gelato)
+ 7. Zencefilli Karamelli — 89  (Dondurma)
+ 8. Mocha Frappe         — 88  (Frappe)
+ 9. Kurabiyeli Frappe    — 87  (Frappe)
+10. Çikolatalı Brownie   — 86  (Dondurma)
+
+=====================================
