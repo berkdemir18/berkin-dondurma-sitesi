@@ -1,0 +1,356 @@
+=====================================
+  BERK'İN DONURMA KATEGORİ LİSTESİ
+    Kumtel Frosti HFRO-01
+    10 Program | 107 Tat
+=====================================
+
+Makine Programları:
+  1. Ice Cream      — Sütlü dondurma
+  2. Lite Ice Cream — Hafif dondurma
+  3. Sorbet         — Sütsüz meyve
+  4. Gelato         — İtalyan usulü
+  5. Frozen Yogurt  — Donmuş yoğurt
+  6. Frappe         — Buzlu kahve
+  7. Slushie        — Buzlaş meyve
+  8. Smoothie       — Meyve/süt karışım
+  9. Milkshake      — Dondurma bazlı
+ 10. Frozen Drink   — Soğuk içecek
+
+Mevcut tarifler ✓ ile işaretli.
+Puan: Berk个人 0-100 zevk sıralaması.
+
+=====================================
+  1. ICE CREAM (Sütlü Dondurma)
+     En klasik program. Sütlü, kremsi.
+=====================================
+
+✓  1. Karamelli               — 97  [Karamelli Favori]
+✓  2. Kahveli                 — 91  [Kahveli]
+✓  3. Zencefilli karamelli    — 89  [Zencefilli Karamelli]
+✓  4. Tiramisu                — 85  [Tiramisu]
+✓  5. Fıstık ezmeli           — 80  [Peanut Butter]
+✓  6. Kremalı Vanilya         — 78  [Kremalı Vanilya]
+✓  7. Muzlu                   — 72  [Muzlu]
+✓  8. Beyaz çikolatalı çilekli — 70  [Beyaz Çik. Çilekli]
+✓  9. Vanilyalı               — 74  [Klasik Vanilya]
+✓ 10. Salepli                 — 97  [Temel Taban — hep salepli]
+✓ 11. Türk kahveli            — YENİ — Türk kahvesi ile
+✓ 12. Karamelize sütlü        — YENİ — Karamel + süt karamelize
+✓ 13. Yanık sütlü             — YENİ — Süt karamelize edilerek
+✓ 14. Keçi sütlü              — YENİ — Keçi sütü ile
+✓ 15. Kakuleli                — YENİ — Kakule tozu
+✓ 16. Kakule-vanilyalı        — YENİ — Kakule + vanilya
+✓ 17. Tarçınlı                — YENİ — Tarçın
+✓ 18. Karamelize muzlu        — YENİ — Karamel + muz
+✓ 19. Fıstık ezmesi-reçelli   — YENİ — PB + reçel
+✓ 20. Ruby çikolatalı         — YENİ — Ruby çikolata
+✓ 21. Çikolatalı Brownie      — 86  [Brownie Mix-In]
+✓ 22. Kadayıflı               — YENİ — Kadayıf parçaları
+✓ 23. Pişmaniyeli             — YENİ — Pişmaniye parçaları
+✓ 24. Leblebili               — YENİ — Leblebi tozu
+✓ 25. Haşhaşlı                — YENİ — Haşhaş tohumu
+✓ 26. Patlamış mısırlı        — YENİ — Mısır gevreği mix-in
+✓ 27. Kestane şekerli         — YENİ — Kestane şekeri parçaları
+✓ 28. Ballı                   — YENİ — Bal ile tatlandır
+✓ 29. Bal-kaymaklı            — YENİ — Bal + kaymak
+✓ 30. Lavanta-ballı           — YENİ — Lavanta + bal
+✓ 31. Gül-lokumlu             — YENİ — Gül suyu + lokum
+✓ 32. Sakızlı                 — YENİ — Damla sakızı
+✓ 33. Karamelize muzlu        — YENİ — Karamel + muz
+✓ 34. Karamel-Patlamış Mısır  — YENİ — Karamel + mısır gevreği
+
+=====================================
+  2. LITE ICE CREAM (Hafif Dondurma)
+     Daha az yağ, hafif formül.
+=====================================
+
+✓  1. Muzlu                   — 45  [Muzlu Light]
+✓  2. Çilekli                 — 43  [Çilekli Light]
+✓  3. Kakaolu                 — 40  [Kakaolu Light]
+✓  4. Vanilyalı               — YENİ — Hafif vanilya
+✓  5. Mango                   — YENİ — Mango light
+✓  6. Böğürtlenli             — YENİ — Böğürtlen light
+✓  7. Yaban mersinli          — YENİ — Yaban mersini light
+✓  8. Limonlu                 — YENİ — Limon light
+
+=====================================
+  3. SORBET (Sütsüz, Meyve Bazlı)
+     Hiç süt yok, saf meyve + şerbet.
+=====================================
+
+✓  1. Yaban mersinli          — 63  [Yaban Mersinli Sorbe]
+✓  2. Kavunlu                 — 50  [Kavunlu Sorbe]
+✓  3. Mangolu                 — 35  [Mango Sorbe]
+✓  4. Şeftalili               — 34  [Şeftali Sorbe]
+✓  5. Vişneli                 — 33  [Vişneli Sorbe]
+✓  6. Limonlu                 — 38  [Limonlu Sorbe]
+✓  7. Çilekli                 — 37  [Çilekli Sorbe]
+✓  8. Kirazlı                 — YENİ — Kiraz püresi + şerbet
+✓  9. Ananaslı                — YENİ — Ananas + şerbet
+✓ 10. Kuşburnulu              — YENİ — Kuşburnu + şerbet
+✓ 11. Böğürtlenli             — YENİ — Böğürtlen + şerbet
+✓ 12. Armutlu                 — YENİ — Armut + şerbet
+✓ 13. Elmalı                  — YENİ — Elma suyu + tarçın
+✓ 14. Ayvalı                  — YENİ — Ayva + şerbet
+✓ 15. Naneli                  — YENİ — Nane + limon
+✓ 16. Mandalinalı             — YENİ — Mandalina suyu
+✓ 17. Ahududulu               — YENİ — Ahududu + şerbet
+✓ 18. Karadutlu               — YENİ — Karadut + şerbet
+✓ 19. Erikli                  — YENİ — Erik + şerbet
+✓ 20. Frambuazlı              — YENİ — Frambuaz + şerbet
+✓ 21. Frenk üzümlü            — YENİ — Frenk üzümü + şerbet
+✓ 22. Bektaşi üzümlü          — YENİ — Bektaşi üzümü + şerbet
+✓ 23. Kızılcıklı              — YENİ — Kızılcık + şerbet
+✓ 24. Ejder meyveli           — YENİ — Ejder meyvesi
+✓ 25. Çarkıfelek meyveli      — YENİ — Çarkıfelek meyvesi
+✓ 26. Guavalı                 — YENİ — Guava + şerbet
+✓ 27. Liçili                  — YENİ — Liçi + şerbet
+✓ 28. Papayalı                — YENİ — Papaya + şerbet
+✓ 29. Pomelolu                — YENİ — Pomelo suyu
+✓ 30. Yuzulu                  — YENİ — Yuzu suyu
+✓ 31. Dutlu                   — YENİ — Dut + şerbet
+✓ 32. Üzümlü                  — YENİ — Üzüm suyu
+✓ 33. Kavunlu-Naneli          — YENİ — Kavun + nane
+✓ 34. Karpuzlu                — YENİ — Karpuz + şerbet
+
+=====================================
+  4. GELATO (İtalyan Usulü)
+     Daha yoğun, daha kremsi, daha az hava.
+=====================================
+
+✓  1. Tuzlu karamelli         — 95  [Karamelli Tuzlu]
+✓  2. Kahveli                 — 90  [Kahveli Gelato]
+✓  3. Çikolatalı              — 84  [Çikolatalı Gelato]
+✓  4. Antep fıstıklı          — 75  [Fıstıklı Gelato]
+✓  5. Klasik İtalyan vanilya  — 74  [Klasik İtalyan]
+✓  6. Fıstık ezmeli           — 80  [Fıstık Ezmeli]
+✓  7. Tahinli                 — 26  [Tahinli Gelato]
+✓  8. Zeytinyağlı limonlu    — 28  [Zeytinyağlı Limonlu]
+✓  9. Karamelli               — 97  [Karamelli — Gelato'da da]
+✓ 10. Fındıklı                — YENİ — Kavrulmuş fındık
+✓ 11. Cevizli                 — YENİ — Ceviz parçaları
+✓ 12. Bademli                 — YENİ — Badem parçaları
+✓ 13. Yer fıstıklı            — YENİ — Yer fıstığı
+✓ 14. Kestaneli               — YENİ — Kestane püresi
+✓ 15. Hurmalı                 — YENİ — Hurma püresi
+✓ 16. İncirli                 — YENİ — İncir dilimleri
+✓ 17. Kayısılı                — YENİ — Kayısı püresi
+✓ 18. Dutlu                   — YENİ — Dut püresi
+✓ 19. Balkabaklı              — YENİ — Balkabağı + tarçın
+✓ 20. Susamlı                 — YENİ — Kavrulmuş susam
+✓ 21. Tahin-pekmezli          — YENİ — Tahin + pekmez
+✓ 22. Keçiboynuzlu            — YENİ — Keçiboynuzu tozu
+
+=====================================
+  5. FROZEN YOĞURT (Donmuş Yoğurt)
+     Yoğurt bazlı, ekşi-tatlı dengesi.
+=====================================
+
+✓  1. Klasik                  — 42  [Klasik Donmuş Yoğurt]
+✓  2. Muzlu Fit               — 60  [Muzlu Fit]
+✓  3. Böğürtlenli vanilyalı   — 53  [Böğürtlenli Vanilyalı]
+✓  4. Mango-Lime              — 30  [Mango-Lime]
+✓  5. Çilekli                 — 32  [Çilekli Donmuş Yoğurt]
+✓  6. Limonlu                 — YENİ — Limon + yoğurt
+✓  7. Ahududulu               — YENİ — Ahududu + yoğurt
+✓  8. Kavunlu                 — YENİ — Kavun + yoğurt
+✓  9. Şeftalili               — YENİ — Şeftali + yoğurt
+✓ 10. Avokadolu               — YENİ — Avokado + yoğurt + bal
+✓ 11. Yaban mersinli          — YENİ — Yaban mersini + yoğurt
+✓ 12. Vanilyalı               — YENİ — Vanilya + yoğurt
+
+=====================================
+  6. FRAPPE (Buzlu Kahve İçecek)
+     Kahve + süt + buz, blend edilmiş.
+=====================================
+
+✓  1. Karamelli               — 93  [Karamelli Frappe]
+✓  2. Mocha                   — 88  [Mocha Frappe]
+✓  3. Kurabiyeli              — 87  [Kurabiyeli Frappe]
+✓  4. Çikolatalı              — 83  [Çikolatalı Frappe]
+✓  5. Klasik Kahve            — 81  [Klasik Kahve Frappe]
+✓  6. Matchalı                — YENİ — Matcha + süt + buz
+✓  7. Earl Grey çaylı         — YENİ — Demli çay + süt + buz
+✓  8. Chai latte aromalı      — YENİ — Chai baharat + süt + buz
+✓  9. Türk kahveli            — YENİ — Türk kahvesi ile
+✓ 10. Vanilyalı               — YENİ — Vanilya frappe
+
+=====================================
+  7. SLUSHIE (Buzlaş)
+     Meyve suyu + buz, hafif ve ferah.
+=====================================
+
+✓  1. Karpuzlu                — 55  [Karpuzlu Slushie]
+✓  2. Portakallı              — 25  [Portakallı Slushie]
+✓  3. Limonatalı              — 23  [Limonatalı Slushie]
+✓  4. Kavunlu                 — 22  [Kavunlu Slushie]
+✓  5. Mandalinalı             — YENİ — Mandalina suyu + buz
+✓  6. Ananaslı                — YENİ — Ananas suyu + buz
+✓  7. Çarkıfelek meyveli      — YENİ — Çarkıfelek suyu + buz
+✓  8. Vişneli                 — YENİ — Vişne suyu + buz
+✓  9. Kızılcıklı              — YENİ — Kızılcık suyu + buz
+✓ 10. Dutlu                   — YENİ — Dut suyu + buz
+✓ 11. Naneli-limonlu          — YENİ — Nane + limon + buz
+
+=====================================
+  8. SMOOTHİE (Meyve/Süt Karışım)
+     Meyve + süt/yoğurt, koyu kıvam.
+=====================================
+
+✓  1. Muzlu fıstık ezmeli     — 65  [Muzlu Fıstık Ezmeli]
+✓  2. Tropikal                — 58  [Tropikal]
+✓  3. Orman Meyveleri         — 56  [Orman Meyveleri]
+✓  4. Mango                   — YENİ — Mango + süt
+✓  5. Çilekli                 — YENİ — Çilek + yoğurt
+✓  6. Avokadolu               — YENİ — Avokado + muz + süt
+✓  7. Papayalı                — YENİ — Papaya + muz
+✓  8. Ejder meyveli           — YENİ — Ejder meyvesi + yoğurt
+✓  9. Böğürtlenli             — YENİ — Böğürtlen + yoğurt
+✓ 10. Yaban mersinli          — YENİ — Yaban mersini + süt
+
+=====================================
+  9. MILKSHAKE (Dondurma Bazlı)
+     Dondurma + süt + mix-in, kalın.
+=====================================
+
+✓  1. Karamelli               — 92  [Karamelli Milkshake]
+✓  2. Oreo                    — 82  [Oreo Milkshake]
+✓  3. Muzlu fıstık ezmeli     — 77  [Muzlu Fıstık Ezmeli MS]
+✓  4. Çikolatalı              — 76  [Çikolatalı Milkshake]
+✓  5. Çilekli                 — 54  [Çilekli Milkshake]
+✓  6. Vanilyalı               — 48  [Vanilyalı Milkshake]
+✓  7. Tiramisu                — 85  [Tiramisu Mix-In]
+✓  8. Fıstık Ezmeli           — 80  [Fıstık Ezmeli Mix-In]
+✓  9. Çikolatalı Fındık      — YENİ — Çikolata + fındık
+✓ 10. Karamelize Muzlu        — YENİ — Karamel + muz
+✓ 11. Tahinli                 — YENİ — Tahin sos
+✓ 12. Beyaz Çikolatalı        — YENİ — Beyaz çikolata
+✓ 13. Brownie-Fıstık          — YENİ — Brownie + fıstık
+✓ 14. Karamel-Patlamış Mısır  — YENİ — Karamel + mısır gevreği
+
+=====================================
+ 10. FROZEN DRINK (Soğuk İçecek)
+     Sıvı bazlı, buz ile, hafif.
+     (Smoothie'den daha akıcı)
+=====================================
+
+✓  1. Çikolatalı              — 68  [Buzlu Çikolata]
+✓  2. Yeşil Çay               — 20  [Buzlu Yeşil Çay]
+✓  3. Süt (Ayran)             — 18  [Buzlu Süt]
+✓  4. Naneli                  — YENİ — Nane + su + buz
+✓  5. Limonlu                 — YENİ — Limon + su + buz
+✓  6. Çaylı                   — YENİ — Demli çay + buz
+✓  7. Portakallı              — YENİ — Portakal suyu + buz
+✓  8. Karpuzlu                — YENİ — Karpuz suyu + buz
+✓  9. Çilekli                 — YENİ — Çilek suyu + süt
+✓ 10. Böğürtlenli             — YENİ — Böğürtlen suyu + buz
+
+=====================================
+  AYNI TAT — ÇOKLU PROGRAM UYUMLU
+  Aynı tat birden fazla
+  programda yapılabilir.
+=====================================
+
+Limonlu:
+  → Sorbe (38), Frozen Yogurt (YENİ),
+    Frozen Drink (YENİ)
+
+Kavunlu:
+  → Sorbe (50), Slushie (22),
+    Frozen Yogurt (YENİ)
+
+Karpuzlu:
+  → Sorbe (YENİ), Slushie (55),
+    Frozen Drink (YENİ)
+
+Mangolu:
+  → Sorbe (35), Frozen Yogurt (30),
+    Smoothie (YENİ)
+
+Çilekli:
+  → Sorbe (37), Frozen Yogurt (32),
+    Milkshake (54), Ice Cream (YENİ),
+    Frozen Drink (YENİ)
+
+Böğürtlenli:
+  → Sorbe (YENİ), Frozen Yogurt (53),
+    Smoothie (YENİ), Frozen Drink (YENİ)
+
+Muzlu:
+  → Ice Cream (72), Lite Ice Cream (45),
+    Frozen Yogurt (60), Milkshake (77),
+    Smoothie (65)
+
+Kahveli:
+  → Ice Cream (91), Gelato (90),
+    Frappe (81)
+
+Karamelli:
+  → Ice Cream (97), Gelato (95),
+    Frappe (93), Milkshake (92)
+
+Vanilyalı:
+  → Ice Cream (74), Gelato (74),
+    Milkshake (48), Lite Ice Cream (YENİ),
+    Frozen Yogurt (YENİ), Frappe (YENİ)
+
+Fıstık Ezmeli:
+  → Ice Cream (80), Gelato (80),
+    Milkshake (77), Smoothie (65)
+
+Tahinli:
+  → Gelato (26), Milkshake (YENİ)
+
+Yaban Mersinli:
+  → Sorbe (63), Frozen Yogurt (YENİ),
+    Smoothie (YENİ), Lite Ice Cream (YENİ)
+
+Portakallı:
+  → Sorbe (YENİ), Slushie (25),
+    Smoothie (YENİ), Frozen Drink (YENİ)
+
+=====================================
+  BERK'İN İLK DENEMESİ ÖNERİLERİ
+=====================================
+
+ICE CREAM için:
+ 1. Türk kahveli      — Kahveyi seviyorsun
+ 2. Karamelize muzlu  — Karamel + muz
+ 3. Kadayıflı          — Textür freak'ler için
+ 4. Tarçınlı           — Karamel + tarçın uyumu
+ 5. Balkabaklı         — Sonbahar favorisi
+
+GELATO için:
+ 1. Fındıklı          — Klasik İtalyan
+ 2. Kestaneli          — Yoğun kestane aroması
+ 3. Tahin-pekmezli     — Türk klasiği
+ 4. Bademli            — Badem + gelato uyumu
+
+SORBE için:
+ 1. Kuşburnulu         — Türk klasiği
+ 2. Ananaslı           — Tropikal
+ 3. Frambuazlı         — Yoğun meyve
+
+SLUSHIE için:
+ 1. Vişneli            — Ekşi-tatlı
+ 2. Kızılcıklı         — Farklı bir tat
+
+FROZEN DRINK için:
+ 1. Naneli             — Ferahlatıcı
+ 2. Portakallı         — Klasik
+
+=====================================
+  ÖZET
+  Toplam: 107 tat
+  Program: 10 programs
+  Ice Cream:        34 tarif
+  Lite Ice Cream:    8 tarif
+  Sorbet:           34 tarif
+  Gelato:           22 tarif
+  Frozen Yogurt:    12 tarif
+  Frappe:           10 tarif
+  Slushie:          11 tarif
+  Smoothie:         10 tarif
+  Milkshake:        14 tarif
+  Frozen Drink:     10 tarif
+=====================================

@@ -4,21 +4,39 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 0.0.0.0",
-    "build": "tsc -b && vite build",
+    "dev": "concurrently -k \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:web": "vite --host 0.0.0.0",
+    "dev:api": "tsx watch server/index.ts",
+    "build": "tsc -b && tsc -p server/tsconfig.json && vite build",
+    "start": "tsx server/index.ts",
+    "test": "vitest run",
     "preview": "vite preview --host 0.0.0.0"
+    ,"admin:create": "tsx server/create-admin.ts"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.0",
+    "helmet": "^8.3.0",
     "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
     "react-router-dom": "latest",
-    "vite": "latest"
+    "vite": "latest",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/express": "^5.0.6",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "typescript": "latest"
+    "@types/supertest": "^7.2.1",
+    "concurrently": "^10.0.3",
+    "supertest": "^7.2.2",
+    "tsx": "^4.23.1",
+    "typescript": "latest",
+    "vitest": "^4.1.10"
   }
 }

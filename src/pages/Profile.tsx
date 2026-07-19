@@ -1,0 +1,29 @@
+import { Award, Flame, Heart, IceCreamBowl, LogOut, Settings, Sparkles, Star, UserRound } from 'lucide-react'
+import { useEffect,useState } from 'react'
+import { Link } from 'react-router-dom'
+import { api,useAuth } from '../auth/AuthContext'
+import type { UserDataProps } from '../App'
+import { recipes } from '../data/recipes'
+
+type Library={ratings:Array<{recipeId:string;score:number;review:string;updatedAt:string}>;recent:Array<{recipeId:string;viewedAt:string}>}
+type Taste={completed:boolean;profile?:{tags:string[];programs:string[];summary:string}}
+
+export default function Profile({favorites,tried}:UserDataProps){
+  const{user,loading,logout,refreshUser}=useAuth(); const[library,setLibrary]=useState<Library>({ratings:[],recent:[]}); const[taste,setTaste]=useState<Taste>({completed:false}); const[editing,setEditing]=useState(false); const[displayName,setDisplayName]=useState(''); const[bio,setBio]=useState(''); const[favoriteProgram,setFavoriteProgram]=useState(''); const[message,setMessage]=useState('')
+  useEffect(()=>{if(user){setDisplayName(user.displayName??user.username);Promise.all([api<Library>('/api/me/library'),api<Taste>('/api/me/taste-profile')]).then(([l,t])=>{setLibrary(l);setTaste(t)}).catch(()=>{})}},[user?.id])
+  if(loading)return <div className="container page"><p>Profil yükleniyor…</p></div>
+  if(!user)return <div className="container page profile-empty"><UserRound/><h1>Lezzet arşivin seni bekliyor.</h1><p>Favorilerini ve notlarını bütün cihazlarında korumak için giriş yap.</p><div><Link className="button primary" to="/giris">Giriş yap</Link><Link className="button secondary" to="/kayit">Kayıt ol</Link></div></div>
+  const badges=[{name:'İlk Kaşık',active:tried.length>=1},{name:'Frosti Çırağı',active:tried.length>=10},{name:'Eleştirmen',active:library.ratings.length>=5}]
+  const journey=Math.min(100,Math.round((Math.min(tried.length,10)/10*.6+Math.min(favorites.length,10)/10*.25+Math.min(library.ratings.length,5)/5*.15)*100))
+  const save=async()=>{try{await api('/api/me/profile',{method:'PATCH',body:JSON.stringify({displayName,bio,favoriteProgram:favoriteProgram||null})});await refreshUser();setEditing(false);setMessage('Profil güncellendi.')}catch(e){setMessage(e instanceof Error?e.message:'Kaydedilemedi.')}}
+  return <div className="container page profile-page">
+    <header className="profile-header"><div className="avatar">{user.username.slice(0,1).toLocaleUpperCase('tr-TR')}</div><div><small>{user.role==='admin'?'Yönetici':'Frosti üyesi'}</small><h1>{user.displayName||user.username}</h1><p>@{user.username}</p></div><div className="profile-actions"><button className="button secondary" onClick={()=>setEditing(!editing)}><Settings/> Profili düzenle</button>{user.role==='admin'&&<Link className="button primary" to="/yonetim">Yönetim</Link>}<button className="button secondary" onClick={logout}><LogOut/> Çıkış</button></div></header>
+    {editing&&<section className="profile-editor"><label>Görünen ad<input value={displayName} onChange={e=>setDisplayName(e.target.value)}/></label><label>Kısa tanıtım<textarea value={bio} onChange={e=>setBio(e.target.value)} maxLength={300}/></label><label>Favori program<input value={favoriteProgram} onChange={e=>setFavoriteProgram(e.target.value)} placeholder="Örn. Gelato"/></label><button className="button primary" onClick={save}>Değişiklikleri kaydet</button></section>}<p role="status">{message}</p>
+    <div className="profile-stats"><article><Heart/><strong>{favorites.length}</strong><span>Favori</span></article><article><IceCreamBowl/><strong>{tried.length}</strong><span>Denendi</span></article><article><Star/><strong>{library.ratings.length}</strong><span>Değerlendirme</span></article></div>
+    <section className="profile-journey"><div><Flame/><span><small>Frosti yolculuğun</small><b>{journey}% tamamlandı</b></span></div><i><b style={{width:`${journey}%`}}/></i><p>10 tarif dene, 10 favori seç ve 5 değerlendirme yaparak profilini tamamla.</p></section>
+    <section className="profile-section taste-card"><h2>Lezzet profilin</h2>{taste.completed&&taste.profile?<><p>{taste.profile.summary}</p><div className="profile-tags">{taste.profile.tags.map(tag=><span key={tag}>{tag}</span>)}</div><div className="taste-actions"><Link className="button secondary" to="/lezzet-anketi?mode=edit">Cevapları güncelle</Link><Link className="button primary" to="/lezzet-anketi?mode=results"><Sparkles/> Önerileri göster</Link></div></>:<><p>Önerileri kişiselleştirmek için anketi tamamla.</p><Link className="button primary" to="/lezzet-anketi?mode=edit">Lezzet profilini oluştur</Link></>}</section>
+    <section className="profile-section"><h2>Rozetler</h2><div className="badge-row">{badges.map(b=><article className={b.active?'active':''} key={b.name}><Award/><span>{b.name}</span></article>)}</div></section>
+    <section className="profile-section"><h2>Favori tariflerin</h2>{favorites.length?<div className="profile-list">{recipes.filter(r=>favorites.includes(r.slug)).slice(0,8).map(r=><Link key={r.id} to={`/tarif/${r.slug}`}>{r.image&&<img src={r.image} alt=""/>}<span>{r.name}<small>{r.programName}</small></span><b>{r.berkScore??'—'}</b></Link>)}</div>:<div className="profile-empty-list"><span>🍦</span><p>Henüz favori eklemedin. Tariflerdeki kalp simgesiyle kendi vitrinini oluşturmaya başla.</p><Link to="/tarifler">Tarifleri keşfet</Link></div>}</section>
+    <section className="profile-section"><h2>Son değerlendirmelerin</h2>{library.ratings.length?<div className="profile-list">{library.ratings.slice(0,8).map(item=>{const r=recipes.find(x=>x.id===item.recipeId);return r?<Link key={item.recipeId} to={`/tarif/${r.slug}`}><span>{r.name}<small>{item.review||'Yorum eklenmedi'}</small></span><b>{item.score}</b></Link>:null})}</div>:<p>Henüz değerlendirme yapmadın.</p>}</section>
+  </div>
+}

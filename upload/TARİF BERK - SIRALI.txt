@@ -1,0 +1,779 @@
+=====================================
+  BERK'İN DONURMA SIRALAMASI
+   107 Tat — 0-100 Puanlama
+   Test sonucu oluşturuldu
+=====================================
+
+Profil: Karamel favori, kahve seviyor, sütlü çikolata,
+tuzlu-tatlı dengesi, meyvelere ilgili ama tropikallere uzak,
+çay/tropikal/macera tatlara düşük puan.
+
+-------------------------------------
+  1. KARAMELLİ (DONDURMA) — 97
+-------------------------------------
+Program: Ice Cream
+Favori tatın! Karamel her zaman bir numara.
+
+-------------------------------------
+  2. KARAMELLİ TUZLU (GELATO) — 95
+-------------------------------------
+Program: Gelato
+Karamel + tuz = tuzlu-tatlı dengesi tam sana göre.
+
+-------------------------------------
+  3. KARAMELLİ FRAPPE — 93
+-------------------------------------
+Program: Frappe
+Espresso + karamel sos + süt + buz + tuz.
+
+-------------------------------------
+  4. KARAMELLİ MİLKSHAKE — 92
+-------------------------------------
+Program: Milkshake
+Karamelli dondurma + karamel sos + süt.
+
+-------------------------------------
+  5. KAHVELİ (DONDURMA) — 91
+-------------------------------------
+Program: Ice Cream
+Phillips espresso ile denenmiş, yenen en iyi dondurmalardan.
+
+-------------------------------------
+  6. KAHVELİ GELATO — 90
+-------------------------------------
+Program: Gelato
+İtalyan usulü yoğun kahve lezzeti. 2 shot espresso ile.
+
+-------------------------------------
+  7. ZENCEFİLLİ KARAMELLİ — 89
+-------------------------------------
+Program: Ice Cream
+Karamel + hafif zencefil acılığı.
+
+-------------------------------------
+  8. KARAMELİZE MUZLU — 88
+-------------------------------------
+Program: Ice Cream
+Karamel + muz kombosu. Severim cevabı geldi.
+
+-------------------------------------
+  9. MOCHA FRAPPE — 88
+-------------------------------------
+Program: Frappe
+Espresso + çikolata sos + süt.
+
+-------------------------------------
+ 10. KURABİYELİ FRAPPE — 87
+-------------------------------------
+Program: Frappe
+Espresso + süt + Oreo kurabiye.
+
+-------------------------------------
+ 11. ÇİKOLATALI BROWNIE (DONDURMA) — 86
+-------------------------------------
+Program: Ice Cream
+Yoğun çikolata + brownie parçacıkları.
+
+-------------------------------------
+ 12. TIRAMİSU (DONDURMA) — 85
+-------------------------------------
+Program: Ice Cream
+Kahve + mascarpone + kakao.
+
+-------------------------------------
+ 13. ÇİKOLATALI GELATO — 84
+-------------------------------------
+Program: Gelato
+150g bitter çikolata ile yoğun İtalyan çikolatası.
+
+-------------------------------------
+ 14. ÇİKOLATALI FRAPPE — 83
+-------------------------------------
+Program: Frappe
+Espresso + kakao + süt + buz.
+
+-------------------------------------
+ 15. HURMA-CEVİZLİ — 82
+-------------------------------------
+Program: Ice Cream
+Hurma + ceviz. Severim — tatlı ve doyurucu combo.
+
+-------------------------------------
+ 16. OREO MİLKSHAKE — 82
+-------------------------------------
+Program: Milkshake
+Vanilyalı dondurma + Oreo + süt.
+
+-------------------------------------
+ 17. İNCİR-BADEMLİ — 81
+-------------------------------------
+Program: Ice Cream
+İncir + badem. Severim — doğal tatlılık + çerez.
+
+-------------------------------------
+ 18. KLASİK KAHVE FRAPPE — 81
+-------------------------------------
+Program: Frappe
+Phillips espresso + süt + buz.
+
+-------------------------------------
+ 19. FIRIK EZMELİ (DONDURMA) — 80
+-------------------------------------
+Program: Ice Cream
+Tuzlu-tatlı combo.
+
+-------------------------------------
+ 20. FIRIK EZMESİ-REÇELLİ — 80
+-------------------------------------
+Program: Ice Cream
+PB + reçel. Normal — ilginç ama abartılmamış.
+
+-------------------------------------
+ 21. RUBY ÇİKOLATALI — 79
+-------------------------------------
+Program: Ice Cream
+Ruby çikolata. Severim — farklı çikolata çeşidi.
+
+-------------------------------------
+ 22. KREMALI VANİLYA — 78
+-------------------------------------
+Program: Ice Cream
+Kremsi, yumuşak, her zaman iyi gider.
+
+-------------------------------------
+ 23. MUZLU FISTIK EZMELİ MİLKSHAKE — 77
+-------------------------------------
+Program: Milkshake
+Dondurma + muz + fıstık ezmesi + süt.
+
+-------------------------------------
+ 24. ÇİKOLATALI MİLKSHAKE — 76
+-------------------------------------
+Program: Milkshake
+2 top dondurma + kakao + süt.
+
+-------------------------------------
+ 25. FIRIKLI (GELATO) — 75
+-------------------------------------
+Program: Gelato
+Antep fıstığı ezmesi ile yoğun İtalyan gelato'su.
+
+-------------------------------------
+ 26. KLASİK İTALYAN VANİLYA (GELATO) — 74
+-------------------------------------
+Program: Gelato
+Yumurta sarısı + vanilya çubuğu ile geleneksel İtalyan.
+
+-------------------------------------
+ 27. MUZLU (DONDURMA) — 72
+-------------------------------------
+Program: Ice Cream
+Pratik ve doğal tatlılık.
+
+-------------------------------------
+ 28. DUTLU — 70
+-------------------------------------
+Program: Ice Cream / Sorbe
+Dut püresi. Severim — ekşi-tatlı denge.
+
+-------------------------------------
+ 29. FRENK ÜZÜMLÜ — 70
+-------------------------------------
+Program: Ice Cream / Sorbe
+Frenk üzümü. Severim — ekşi ama lezzetli.
+
+-------------------------------------
+ 30. BEKTAŞİ ÜZÜMLÜ — 70
+-------------------------------------
+Program: Ice Cream / Sorbe
+Bektaşi üzümü. Severim — Osmanlı klasiği.
+
+-------------------------------------
+ 31. HÜNNAPLI — 70
+-------------------------------------
+Program: Ice Cream
+Hünnap. Severim — farklı ama lezzetli.
+
+-------------------------------------
+ 32. SAKIZLI — 68
+-------------------------------------
+Program: Ice Cream
+Damla sakızı. Severim — Anadolu klasiği.
+
+-------------------------------------
+ 33. BEYAZ ÇİKOLATALI ÇİLEKLİ — 68
+-------------------------------------
+Program: Ice Cream
+Beyaz çikolata + taze çilek.
+
+-------------------------------------
+ 34. FRAMBUAZLI — 68
+-------------------------------------
+Program: Sorbe / Ice Cream
+Frambuaz. Severim — yoğun meyve aroması.
+
+-------------------------------------
+ 35. BUZLU ÇİKOLATA — 68
+-------------------------------------
+Program: Frozen Drink
+Soğuk çikolata içecek.
+
+-------------------------------------
+ 36. KARADUTLU — 65
+-------------------------------------
+Program: Sorbe / Ice Cream
+Karadut. Severim — koyu renkli meyve.
+
+-------------------------------------
+ 37. KARPUZLU SLUSHIE — 65
+-------------------------------------
+Program: Slushie
+Karpuz + süt + bal.
+
+-------------------------------------
+ 38. MUZLU FISTIK EZMELİ SMOOTHİE — 65
+-------------------------------------
+Program: Smoothie
+Muz + fıstık ezmesi + süt + bal.
+
+-------------------------------------
+ 39. ARMUTLU — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Armut. Severim — hafif tatlı.
+
+-------------------------------------
+ 40. ELMALI — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Elma + tarçın. Severim — sonbahar tadı.
+
+-------------------------------------
+ 41. MANDALINALI — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Mandalina. Severim — narenciye ama portakaldan iyi.
+
+-------------------------------------
+ 42. AHUDUDULU — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Ahududu. Severim — tadını tam hatırlamıyorum ama seviyorum.
+
+-------------------------------------
+ 43. ÜZÜMLÜ — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Üzüm püresi. Severim — doğal tatlılık.
+
+-------------------------------------
+ 44. KARA ÜZÜMLÜ — 63
+-------------------------------------
+Program: Sorbe / Ice Cream
+Kara üzüm. Severim — koyu üzüm aroması.
+
+-------------------------------------
+ 45. YABAN MERSİNLİ SORBE — 63
+-------------------------------------
+Program: Sorbe
+Ekşi-tatlı, ferahlatıcı.
+
+-------------------------------------
+ 46. MUZLU FIT (DONMUŞ YOĞURT) — 60
+-------------------------------------
+Program: Frozen Yogurt
+Hafif ve sağlıklı.
+
+-------------------------------------
+ 47. TROPİKAL SMOOTHİE — 58
+-------------------------------------
+Program: Smoothie
+Mango + ananas + muz + Hindistan cevizi sütü.
+
+-------------------------------------
+ 48. ORMAN MEYVELERİ SMOOTHİE — 56
+-------------------------------------
+Program: Smoothie
+Çilek + böğürtlen + ahududu + yoğurt.
+
+-------------------------------------
+ 49. KARPUZLU SLUSHIE — 55
+-------------------------------------
+Program: Slushie
+Karpuz + buz.
+
+-------------------------------------
+ 50. ÇİLEKLİ MİLKSHAKE — 54
+-------------------------------------
+Program: Milkshake
+Dondurma + çilek + süt.
+
+-------------------------------------
+ 51. BÖĞÜRTLENLİ VANİLYALI (DONMUŞ YOĞURT) — 53
+-------------------------------------
+Program: Frozen Yogurt
+Tek kapta iki lezzet.
+
+-------------------------------------
+ 52. KESTANE ŞEKERLİ — 52
+-------------------------------------
+Program: Ice Cream
+Kestane şekeri parçaları. Normal — tanıdık ama abartılmamış.
+
+-------------------------------------
+ 53. LEBLEBİLİ — 50
+-------------------------------------
+Program: Ice Cream
+Leblebi tozu. Severim ama "kaldır bu saçmalığı" dedin → düşük puan: 25
+
+--- DÜZELTME ---
+  53. LEBLEBİLİ — 25
+-------------------------------------
+Program: Ice Cream
+Sevmem. "Kaldır bu saçmalığı."
+
+-------------------------------------
+ 54. KAVUNLU SORBE — 50
+-------------------------------------
+Program: Sorbe
+Pratik ve viral, meyveli.
+
+-------------------------------------
+ 55. YER FIRIKLI — 48
+-------------------------------------
+Program: Ice Cream
+Yer fıstığı. Normal — fıstık ezmeli daha iyi.
+
+-------------------------------------
+ 56. FINDIKLI — 48
+-------------------------------------
+Program: Ice Cream / Gelato
+Kavrulmuş fındık. Normal.
+
+-------------------------------------
+ 57. CEVİZLİ — 48
+-------------------------------------
+Program: Ice Cream / Gelato
+Ceviz parçaları. Normal.
+
+-------------------------------------
+ 58. YOĞURTLU — 48
+-------------------------------------
+Program: Frozen Yogurt
+Klasik yoğurt. Normal.
+
+-------------------------------------
+ 59. HİNDİSTAN CEVİZLİ — 48
+-------------------------------------
+Program: Ice Cream
+Hindistan cevizi. Normal.
+
+-------------------------------------
+ 60. BADİMLİ — 48
+-------------------------------------
+Program: Ice Cream / Gelato
+Badem parçaları. Normal.
+
+-------------------------------------
+ 61. TARÇINLI — 48
+-------------------------------------
+Program: Ice Cream
+Tarçın. Normal.
+
+-------------------------------------
+ 62. ERİKLİ — 48
+-------------------------------------
+Program: Sorbe / Ice Cream
+Erik püresi. Normal.
+
+-------------------------------------
+ 63. PİŞMANYİELİ — 48
+-------------------------------------
+Program: Ice Cream
+Pişmaniye parçaları. Normal.
+
+-------------------------------------
+ 64. FIRIK EZMESİ-REÇELLİ — 48
+-------------------------------------
+Program: Ice Cream
+PB + reçel. Normal.
+
+-------------------------------------
+ 65. BAL-SUSAMLI — 48
+-------------------------------------
+Program: Ice Cream
+Bal + susam. Normal.
+
+-------------------------------------
+ 66. KAHVE-KAKULELİ — 48
+-------------------------------------
+Program: Ice Cream
+Kahve + kakule. Normal.
+
+-------------------------------------
+ 67. KAKULE-VANİLYALI — 48
+-------------------------------------
+Program: Ice Cream
+Kakule + vanilya. Normal.
+
+-------------------------------------
+ 68. FESLEĞEN-ÇİLEKLİ — 48
+-------------------------------------
+Program: Ice Cream
+Fesleğen + çilek. Normal.
+
+-------------------------------------
+ 69. KESTANELİ — 48
+-------------------------------------
+Program: Gelato / Ice Cream
+Kestane püresi. Normal.
+
+-------------------------------------
+ 70. AYVALI — 45
+-------------------------------------
+Program: Sorbe / Ice Cream
+Ayva. Normal.
+
+-------------------------------------
+ 71. NANELİ — 45
+-------------------------------------
+Program: Sorbe / Frozen Drink
+Nane. Normal.
+
+-------------------------------------
+ 72. İĞDELİ — 45
+-------------------------------------
+Program: Sorbe / Ice Cream
+İğde. Normal — bilindik meyve.
+
+-------------------------------------
+ 73. SUSAMLI — 45
+-------------------------------------
+Program: Ice Cream
+Kavrulmuş susam. Normal ama sevmem dedin → 25
+
+--- DÜZELTME ---
+  73. SUSAMLI — 25
+-------------------------------------
+Program: Ice Cream
+Sevmem.
+
+-------------------------------------
+ 74. TAḤIN-PEKMEZLİ — 45
+-------------------------------------
+Program: Ice Cream
+Tahin + pekmez. Normal.
+
+-------------------------------------
+ 75. BAL-KAYMAKLI — 45
+-------------------------------------
+Program: Ice Cream
+Bal + kaymak. Normal.
+
+-------------------------------------
+ 76. YANIK SÜTLÜ — 45
+-------------------------------------
+Program: Ice Cream
+Süt karamelize. Normal.
+
+-------------------------------------
+ 77. PATLAMIŞ MISIRLI — 30
+-------------------------------------
+Program: Ice Cream
+Mısır gevreği. "Kaldır bu saçmalığı" → sevmem.
+
+-------------------------------------
+ 78. MUŞMULALI — 35
+-------------------------------------
+Program: Sorbe / Ice Cream
+Muşmula. Sevmem.
+
+-------------------------------------
+ 79. KIZILIKLI — 35
+-------------------------------------
+Program: Sorbe / Ice Cream
+Kızılcık. Sevmem.
+
+-------------------------------------
+ 80. ALIÇLI — 35
+-------------------------------------
+Program: Sorbe / Ice Cream
+Alıç. Sevmem.
+
+-------------------------------------
+ 81. KIRAZLI — 40
+-------------------------------------
+Program: Sorbe / Ice Cream
+Kiraz. Fark yok, favori değil.
+
+-------------------------------------
+ 82. VANİLYALI (DONMUŞ YOĞURT) — 42
+-------------------------------------
+Program: Frozen Yogurt
+Vanilya + yoğurt. Normal ama puan yok.
+
+-------------------------------------
+ 83. ANANASLI — 30
+-------------------------------------
+Program: Sorbe
+Ananas. Sevmem.
+
+-------------------------------------
+ 84. KUŞBURNULU — 30
+-------------------------------------
+Program: Sorbe
+Kuşburnu. Sevmem.
+
+-------------------------------------
+ 85. ACI BİBERLİ — 28
+-------------------------------------
+Program: Ice Cream
+Acı biber. Bilmiyorum ama macera → düşük puan.
+
+-------------------------------------
+ 86. KARAMELİZE SÜTLÜ — 45
+-------------------------------------
+Program: Ice Cream
+Karamel + süt karamelize. Normal.
+
+-------------------------------------
+ 87. KEÇİ SÜTLÜ — 25
+-------------------------------------
+Program: Ice Cream
+Keçi sütü. Sevmem.
+
+-------------------------------------
+ 88. SAFRANLI — 25
+-------------------------------------
+Program: Ice Cream
+Safran. Sevmem.
+
+-------------------------------------
+ 89. KAKULELİ — 25
+-------------------------------------
+Program: Ice Cream
+Kakule. Sevmem.
+
+-------------------------------------
+ 90. BERGAMOTLU — 25
+-------------------------------------
+Program: Ice Cream
+Bergamot. Sevmem.
+
+-------------------------------------
+ 91. MATCHALI — 25
+-------------------------------------
+Program: Ice Cream / Frappe
+Matcha. Sevmem.
+
+-------------------------------------
+ 92. EARL GREY ÇAYLI — 25
+-------------------------------------
+Program: Ice Cream / Frappe
+Earl Grey. Sevmem.
+
+-------------------------------------
+ 93. YASEMİN ÇAYLI — 25
+-------------------------------------
+Program: Ice Cream
+Yasemin çayı. Sevmem.
+
+-------------------------------------
+ 94. CHAİ LATTE AROMALI — 25
+-------------------------------------
+Program: Ice Cream / Frappe
+Chai baharat. Sevmem.
+
+-------------------------------------
+ 95. ADAÇAYLI — 25
+-------------------------------------
+Program: Ice Cream
+Adaçayı. Sevmem.
+
+-------------------------------------
+ 96. IHLAMURLU — 25
+-------------------------------------
+Program: Ice Cream
+Ihlamur çayı. Sevmem.
+
+-------------------------------------
+ 97. MELİSA ÇAYLI — 25
+-------------------------------------
+Program: Ice Cream
+Melisa çayı. Sevmem.
+
+-------------------------------------
+ 98. ÇAYLI — 25
+-------------------------------------
+Program: Ice Cream
+Demli çay. Sevmem.
+
+-------------------------------------
+ 99. KADAYIFLI — 25
+-------------------------------------
+Program: Ice Cream
+Kadayıf parçaları. Sevmem.
+
+-------------------------------------
+100. AKÇAAĞAÇLI — 25
+-------------------------------------
+Program: Ice Cream
+Akçaağaç şurubu. Sevmem.
+
+-------------------------------------
+101. HAŞHAŞLI — 25
+-------------------------------------
+Program: Ice Cream
+Haşhaş tohumu. Sevmem.
+
+-------------------------------------
+102. KEÇİBOYNUZLU — 25
+-------------------------------------
+Program: Ice Cream
+Keçiboynuzu. Sevmem.
+
+-------------------------------------
+103. TÜRK KAHVELİ — 40
+-------------------------------------
+Program: Ice Cream
+Türk kahvesi. Sevmem dedin → düşük puan.
+
+-------------------------------------
+104. BALLI — 45
+-------------------------------------
+Program: Ice Cream
+Bal. Normal.
+
+-------------------------------------
+105. LAVANTA-BALLI — 25
+-------------------------------------
+Program: Ice Cream
+Lavanta + bal. Sevmem.
+
+-------------------------------------
+106. GÜL-LOKUMLU — 25
+-------------------------------------
+Program: Ice Cream
+Gül suyu + lokum. Sevmem.
+
+-------------------------------------
+107. SAFRAN-BADEMLİ — 25
+-------------------------------------
+Program: Ice Cream
+Safran + badem. Sevmem.
+
+-------------------------------------
+108. BİBERİYE-PORTAKALLI — 25
+-------------------------------------
+Program: Ice Cream
+Biberiye + portakal. Sevmem.
+
+
+=====================================
+  BERK'İN DONURMA SIRALAMASI
+   Tümü — 0-100 Puanlama
+=====================================
+
+  1. Karamelli              — 97  (Ice Cream)
+  2. Karamelli Tuzlu        — 95  (Gelato)
+  3. Karamelli Frappe       — 93  (Frappe)
+  4. Karamelli Milkshake    — 92  (Milkshake)
+  5. Kahveli                — 91  (Ice Cream)
+  6. Kahveli Gelato         — 90  (Gelato)
+  7. Zencefilli Karamelli   — 89  (Ice Cream)
+  8. Karamelize Muzlu       — 88  (Ice Cream)
+  9. Mocha Frappe           — 88  (Frappe)
+ 10. Kurabiyeli Frappe      — 87  (Frappe)
+ 11. Çikolatalı Brownie     — 86  (Ice Cream)
+ 12. Tiramisu               — 85  (Ice Cream)
+ 13. Çikolatalı Gelato      — 84  (Gelato)
+ 14. Çikolatalı Frappe      — 83  (Frappe)
+ 15. Hurma-Cevizli          — 82  (Ice Cream)
+ 16. Oreo Milkshake         — 82  (Milkshake)
+ 17. İncir-Bademli          — 81  (Ice Cream)
+ 18. Klasik Kahve Frappe    — 81  (Frappe)
+ 19. Fıstık Ezmeli          — 80  (Ice Cream)
+ 20. Fıstık Ezmesi-Reçelli  — 80  (Ice Cream)
+ 21. Ruby Çikolatalı        — 79  (Ice Cream)
+ 22. Kremalı Vanilya        — 78  (Ice Cream)
+ 23. Muzlu Fıst. Ezmeli MS  — 77  (Milkshake)
+ 24. Çikolatalı Milkshake   — 76  (Milkshake)
+ 25. Fıstıklı Gelato        — 75  (Gelato)
+ 26. Klasik İtalyan Vanilya — 74  (Gelato)
+ 27. Muzlu                  — 72  (Ice Cream)
+ 28. Dutlu                  — 70  (Ice Cream/Sorbe)
+ 29. Frenk Üzümlü           — 70  (Ice Cream/Sorbe)
+ 30. Bektaşi Üzümlü         — 70  (Ice Cream/Sorbe)
+ 31. Hünnaplı               — 70  (Ice Cream)
+ 32. Sakızlı                — 68  (Ice Cream)
+ 33. Beyaz Çik. Çilekli     — 68  (Ice Cream)
+ 34. Frambuazlı             — 68  (Sorbe/Ice Cream)
+ 35. Buzlu Çikolata         — 68  (Frozen Drink)
+ 36. Karadutlu              — 65  (Sorbe/Ice Cream)
+ 37. Karpuzlu Slushie       — 65  (Slushie)
+ 38. Muzlu Fıst. Ezmeli Sm  — 65  (Smoothie)
+ 39. Armutlu                — 63  (Sorbe/Ice Cream)
+ 40. Elmalı                 — 63  (Sorbe/Ice Cream)
+ 41. Mandalinalı            — 63  (Sorbe/Ice Cream)
+ 42. Ahududulu              — 63  (Sorbe/Ice Cream)
+ 43. Üzümlü                 — 63  (Sorbe/Ice Cream)
+ 44. Kara Üzümlü            — 63  (Sorbe/Ice Cream)
+ 45. Yaban Mersinli Sorbe   — 63  (Sorbe)
+ 46. Muzlu Fit              — 60  (Frozen Yogurt)
+ 47. Tropikal Smoothie      — 58  (Smoothie)
+ 48. Orman Meyveleri Sm     — 56  (Smoothie)
+ 49. Karpuzlu Slushie       — 55  (Slushie)
+ 50. Çilekli Milkshake      — 54  (Milkshake)
+ 51. Böğürtlenli Van. FY    — 53  (Frozen Yogurt)
+ 52. Kestane Şekerli        — 52  (Ice Cream)
+ 53. Kavunlu Sorbe          — 50  (Sorbe)
+ 54. Yer Fıstıklı           — 48  (Ice Cream)
+ 55. Fındıklı              — 48  (Ice Cream/Gelato)
+ 56. Cevizli                — 48  (Ice Cream/Gelato)
+ 57. Yoğurtlu               — 48  (Frozen Yogurt)
+ 58. Hindistan Cevizli      — 48  (Ice Cream)
+ 59. Bademli                — 48  (Ice Cream/Gelato)
+ 60. Tarçınlı               — 48  (Ice Cream)
+ 61. Erikli                 — 48  (Sorbe/Ice Cream)
+ 62. Pişmaniyeli            — 48  (Ice Cream)
+ 63. Karamelize Sütlü       — 45  (Ice Cream)
+ 64. Ballı                  — 45  (Ice Cream)
+ 65. Tahin-Pekmezli         — 45  (Ice Cream)
+ 66. Bal-Kaymaklı           — 45  (Ice Cream)
+ 67. Yanık Sütlü            — 45  (Ice Cream)
+ 68. Ayvalı                 — 45  (Sorbe/Ice Cream)
+ 69. Naneli                 — 45  (Sorbe/Frozen Drink)
+ 70. İğdeli                 — 45  (Sorbe/Ice Cream)
+ 71. Kirazlı                — 40  (Sorbe/Ice Cream)
+ 72. Türk Kahveli           — 40  (Ice Cream)
+ 73. Muşmulalı              — 35  (Sorbe/Ice Cream)
+ 74. Kızılcıklı             — 35  (Sorbe/Ice Cream)
+ 75. Alıçlı                 — 35  (Sorbe/Ice Cream)
+ 76. Ananaslı               — 30  (Sorbe)
+ 77. Kuşburnulu             — 30  (Sorbe)
+ 78. Patlamış Mısırlı       — 30  (Ice Cream)
+ 79. Acı Biberli            — 28  (Ice Cream)
+ 80. Keçi Sütlü             — 25  (Ice Cream)
+ 81. Safranlı               — 25  (Ice Cream)
+ 82. Kakuleli               — 25  (Ice Cream)
+ 83. Bergamotlu             — 25  (Ice Cream)
+ 84. Matchalı               — 25  (Ice Cream/Frappe)
+ 85. Earl Grey Çaylı        — 25  (Ice Cream/Frappe)
+ 86. Yasemin Çaylı          — 25  (Ice Cream)
+ 87. Chai Latte Aromalı     — 25  (Ice Cream/Frappe)
+ 88. Adaçaylı               — 25  (Ice Cream)
+ 89. Ihlamurlu              — 25  (Ice Cream)
+ 90. Melisa Çaylı           — 25  (Ice Cream)
+ 91. Çaylı                  — 25  (Ice Cream)
+ 92. Kadayıflı              — 25  (Ice Cream)
+ 93. Akçaağaçlı             — 25  (Ice Cream)
+ 94. Haşhaşlı               — 25  (Ice Cream)
+ 95. Keçiboynuzlu           — 25  (Ice Cream)
+ 96. Lavanta-Ballı          — 25  (Ice Cream)
+ 97. Gül-Lokumlu            — 25  (Ice Cream)
+ 98. Safran-Bademli         — 25  (Ice Cream)
+ 99. Biberiye-Portakallı    — 25  (Ice Cream)
+100. Leblebili              — 25  (Ice Cream)
+101. Susamlı                — 25  (Ice Cream)
+
+=====================================
